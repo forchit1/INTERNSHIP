@@ -1,0 +1,208 @@
+header{
+    height: 700px;
+    background: url(./sup.jpeg);
+    width: 100%;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial,sans-serif;
+}
+body{
+    background-color: #f4f4f4;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container{
+    position: absolute;
+    top:20px ;
+    background-color: #fff;
+    height: 99%;
+    width: 38%;
+    left: 10%;
+    padding: 39px;
+    border-radius:10px ;
+    box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
+}
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: black;
+}
+.formgroup{
+    margin-bottom: 30px;
+    width: 31%;
+}
+.pas{
+    height: 30px;
+    width: 80%;
+}
+.set{
+    height: 30px;
+    width: 80%;
+}
+.tet{
+    height: 30px;
+    width: 80%;
+}
+.yet{
+    height: 30px;
+    width: 80%;
+}
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+button{
+    color: white;
+    background-color: black;
+    padding: 8px;
+    border-radius: 5px;
+    width: 50%;
+    cursor: pointer;
+}
+.YO{
+    margin: 0 auto;
+    position: absolute;
+    top: 90%;
+    height: 30px;
+    left: 8%;
+    width: 70%;
+}
+.pls{
+    margin: 0 auto;
+    position: absolute;
+    top: 79%;
+    height: 30px;
+    width: 70%;
+    left: 8%;
+    background-color: white;
+    color: black;
+}
+.thi{
+    margin: 0 auto;
+    position: absolute;
+    top:68% ;
+    height: 30px;
+    width: 70%;
+    left: 8%;
+}
+.divider{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 22%;
+    left: 40%;
+    color: black;
+    font-size: 12px;
+}
+.divider::before
+.divider::after{
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.tr{
+    font-size: 13px;
+}
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}   
+.tain{
+    color: black;
+    margin: 0 auto;
+    position: absolute;
+    top: 8px;
+    border: 3px solid white;
+    background-color:white;
+    height: 97%;
+    width: 67%;
+    left: 130%;
+    padding: 39%;
+    border-radius:10px;
+    box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
+}
+h2{
+    margin: 0 auto;
+    position: absolute;
+    text-align: center;
+    bottom: 88%;
+    left: 10%;
+    font-size: 35PX;
+}
+.come{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 80%;
+    left: 10%;
+    
+}
+.my{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 64%;
+    left: 10%;
+    height: 35PX;
+    width: 80%;
+    
+}
+.vip{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 47%;
+    left: 10%;
+    height: 35PX;
+    width: 80%;
+}
+.now{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 34%;
+    left: 10%;
+    height: 20px;
+}
+.hub{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 34%;
+    left: 15%;
+}
+.rip{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    background-color: forestgreen;
+    width: 83%;
+}
+.bb{
+    margin: 0 auto;
+    position: absolute;
+    bottom: 15%;
+    left: 17%;
+}
+
+
+
+
+
+
+
